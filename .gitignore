@@ -1,0 +1,23 @@
+# data
+/data
+*.csv
+*.parquet
+
+# notebook
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.venv-vote/
+
+# mac
+.DS_Store
+
+# local outputs
+/project/results/*.csv
+/project/results/oof_data/*
+/project/results/submissions/*
+!/project/results/oof_data/.gitkeep
+!/project/results/submissions/.gitkeep
